@@ -5,4 +5,8 @@ Aquí adoraremos al fucking god Jose, el único e inigualable capaz de terminar 
 for(i = 0; i<=Raul.lenghtTime(); i++){
     System.out.println("Jose acaba todos los trabajos");
     return like a boss;
+        if(trabajo!="NO TERMINADO")
+          System.out.println("ESTO ESTA HECHO SHUR");
+            else 
+                return imposible;
 }
