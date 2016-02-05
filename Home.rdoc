@@ -7,6 +7,6 @@ Aquí adoraremos al fucking god Jose, el único e inigualable capaz de terminar 
     return like a boss;
         if(trabajo!="NO TERMINADO")
           System.out.println("ESTO ESTA HECHO SHUR");
-            else 
-                return imposible;
+        else 
+          return imposible;
  }
