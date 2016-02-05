@@ -1,0 +1,1 @@
+# Este es el pie de la shurpágina, el wikitroller se encarga de todo
