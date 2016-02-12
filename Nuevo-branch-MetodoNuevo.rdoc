@@ -1,3 +1,5 @@
 Se ha refactorizado el método añadir y he creado un nuevo branch para comprobar si la funcionalidad es efectiva sin modificar la rama principal del proyecto.
 
-El nombre para el nuevo branch es MetodoNuevo
+El nombre para el nuevo branch es MetodoNuevo.
+
+Modificado por Jose el 09/02/2016.
