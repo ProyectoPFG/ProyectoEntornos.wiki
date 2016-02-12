@@ -1,12 +1,8 @@
 Welcome to the ProyectoFuckingGod wiki!
 
-Aquí adoraremos al fucking god Jose, el único e inigualable capaz de terminar todos los ejercicios de programación antes de que Raúl encienda el pc.
+Hemos creado un proyecto al cual le hemos agregado un proyecto ya creado en la clase de Raúl de Java.
+Una vez creado el proyecto, hemos hecho los pasos lógicos para crear el repositorio local de dicho proyecto para Github, y haciendo el respectivo Commit. 
 
- for(i = 0; i<=Raul.lenghtTime(); i++){
-    System.out.println("Jose acaba todos los trabajos");
-    return like a boss;
-        if(trabajo!="NO TERMINADO")
-          System.out.println("ESTO ESTA HECHO SHUR");
-        else 
-          return imposible;
- }
+Hecho el Commit, hemos hecho el Push en NetBeans, para subir el proyecto a Github.
+
+Posteriormente, le agregaremos cambios.
